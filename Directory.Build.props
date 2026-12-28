@@ -1,0 +1,19 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Version>0.1.0</Version>
+    <!-- https addresses. The About tab shows a link for each one that is set. -->
+    <WebsiteUrl>https://highlightactions.blame-dns.dev</WebsiteUrl>
+    <ProjectUrl>https://github.com/michaelmcg/HighlightActions</ProjectUrl>
+    <Product>Highlight Actions</Product>
+    <Company>michaelmcg</Company>
+    <Copyright>Copyright (c) 2026 michaelmcg</Copyright>
+    <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+</Project>

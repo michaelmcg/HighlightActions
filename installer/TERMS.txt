@@ -1,0 +1,27 @@
+By installing or using Highlight Actions, you agree to the terms and license below.
+
+TERMS OF USE AND PRIVACY NOTICE
+
+Independent software
+Highlight Actions is an independent, open-source project. Microsoft does not make, sponsor, or endorse it. It requires Microsoft PowerToys with its Advanced Paste command-line tool. You install PowerToys separately.
+
+AI and data handling
+When you run an action or custom prompt, PowerToys sends your selected text and prompt to the AI model configured in PowerToys Settings. That model may be a third-party online service governed by its own terms and privacy policy. Do not send confidential data you are not authorized to share with that provider.
+
+Local privacy
+Highlight Actions sends no telemetry and does not write your selected text to its log. It keeps text and results only in memory or in temporary files, and deletes them when they are no longer needed or when you close the app. Some features use the Windows clipboard, so Windows may keep a copy in clipboard history or sync it to your other devices. Other programs on this PC may be able to read your custom prompts, so do not put passwords or secrets in them. The README of the project has the details.
+
+Third-party notices
+This installation includes the .NET Desktop Runtime and icon shapes from Fluent UI System Icons (MIT). Full third-party license notices are installed alongside the app in THIRD-PARTY-NOTICES.md, dotnet-LICENSE.txt, and dotnet-ThirdPartyNotices.txt.
+
+----------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Michael McGahan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

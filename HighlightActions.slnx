@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HighlightActions.App/HighlightActions.App.csproj" />
+    <Project Path="src/HighlightActions.Core/HighlightActions.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HighlightActions.App.Tests/HighlightActions.App.Tests.csproj" />
+    <Project Path="tests/HighlightActions.Core.Tests/HighlightActions.Core.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/Demo/HighlightActions.Demo.csproj" />
+  </Folder>
+</Solution>
